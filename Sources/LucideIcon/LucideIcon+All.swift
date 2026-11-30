@@ -149,6 +149,18 @@ extension LucideIcon {
 	/// `app-window-mac`
 	static public let app_window_mac = LucideIcon(identifier: "app-window-mac")
 
+	/// `app-window-mac-minus`
+	static public let app_window_mac_minus = LucideIcon(identifier: "app-window-mac-minus")
+
+	/// `app-window-mac-plus`
+	static public let app_window_mac_plus = LucideIcon(identifier: "app-window-mac-plus")
+
+	/// `app-window-minus`
+	static public let app_window_minus = LucideIcon(identifier: "app-window-minus")
+
+	/// `app-window-plus`
+	static public let app_window_plus = LucideIcon(identifier: "app-window-plus")
+
 	/// `apple`
 	static public let apple = LucideIcon(identifier: "apple")
 
@@ -431,6 +443,9 @@ extension LucideIcon {
 	/// `baggage-claim`
 	static public let baggage_claim = LucideIcon(identifier: "baggage-claim")
 
+	/// `balcony`
+	static public let balcony = LucideIcon(identifier: "balcony")
+
 	/// `ball-wave`
 	static public let ball_wave = LucideIcon(identifier: "ball-wave")
 
@@ -470,8 +485,14 @@ extension LucideIcon {
 	/// `barrel`
 	static public let barrel = LucideIcon(identifier: "barrel")
 
+	/// `baseball`
+	static public let baseball = LucideIcon(identifier: "baseball")
+
 	/// `baseline`
 	static public let baseline = LucideIcon(identifier: "baseline")
+
+	/// `basketball`
+	static public let basketball = LucideIcon(identifier: "basketball")
 
 	/// `bath`
 	static public let bath = LucideIcon(identifier: "bath")
@@ -496,6 +517,9 @@ extension LucideIcon {
 
 	/// `battery-plus`
 	static public let battery_plus = LucideIcon(identifier: "battery-plus")
+
+	/// `beach-ball`
+	static public let beach_ball = LucideIcon(identifier: "beach-ball")
 
 	/// `beaker`
 	static public let beaker = LucideIcon(identifier: "beaker")
@@ -752,6 +776,12 @@ extension LucideIcon {
 	/// `bow-arrow`
 	static public let bow_arrow = LucideIcon(identifier: "bow-arrow")
 
+	/// `bowl-chopsticks`
+	static public let bowl_chopsticks = LucideIcon(identifier: "bowl-chopsticks")
+
+	/// `bowling`
+	static public let bowling = LucideIcon(identifier: "bowling")
+
 	/// `box`
 	static public let box = LucideIcon(identifier: "box")
 
@@ -764,8 +794,14 @@ extension LucideIcon {
 	/// `boxes-linked`
 	static public let boxes_linked = LucideIcon(identifier: "boxes-linked")
 
+	/// `boxing-glove`
+	static public let boxing_glove = LucideIcon(identifier: "boxing-glove")
+
 	/// `braces`
 	static public let braces = LucideIcon(identifier: "braces")
+
+	/// `braces-sigma`
+	static public let braces_sigma = LucideIcon(identifier: "braces-sigma")
 
 	/// `brackets`
 	static public let brackets = LucideIcon(identifier: "brackets")
@@ -1202,6 +1238,9 @@ extension LucideIcon {
 	/// `chevrons-down-up`
 	static public let chevrons_down_up = LucideIcon(identifier: "chevrons-down-up")
 
+	/// `chevrons-down-up-offset`
+	static public let chevrons_down_up_offset = LucideIcon(identifier: "chevrons-down-up-offset")
+
 	/// `chevrons-from-axis-dashed-horizontal`
 	static public let chevrons_from_axis_dashed_horizontal = LucideIcon(identifier: "chevrons-from-axis-dashed-horizontal")
 
@@ -1228,6 +1267,9 @@ extension LucideIcon {
 
 	/// `chevrons-right-left`
 	static public let chevrons_right_left = LucideIcon(identifier: "chevrons-right-left")
+
+	/// `chevrons-right-left-offset`
+	static public let chevrons_right_left_offset = LucideIcon(identifier: "chevrons-right-left-offset")
 
 	/// `chevrons-to-axis-dashed-horizontal`
 	static public let chevrons_to_axis_dashed_horizontal = LucideIcon(identifier: "chevrons-to-axis-dashed-horizontal")
@@ -1715,6 +1757,12 @@ extension LucideIcon {
 	/// `columns-2`
 	static public let columns_2 = LucideIcon(identifier: "columns-2")
 
+	/// `columns-2-plus-left`
+	static public let columns_2_plus_left = LucideIcon(identifier: "columns-2-plus-left")
+
+	/// `columns-2-plus-right`
+	static public let columns_2_plus_right = LucideIcon(identifier: "columns-2-plus-right")
+
 	/// `columns-3`
 	static public let columns_3 = LucideIcon(identifier: "columns-3")
 
@@ -2096,6 +2144,9 @@ extension LucideIcon {
 	/// `eject`
 	static public let eject = LucideIcon(identifier: "eject")
 
+	/// `elevator`
+	static public let elevator = LucideIcon(identifier: "elevator")
+
 	/// `ellipse`
 	static public let ellipse = LucideIcon(identifier: "ellipse")
 
@@ -2342,6 +2393,9 @@ extension LucideIcon {
 	/// `file-text`
 	static public let file_text = LucideIcon(identifier: "file-text")
 
+	/// `file-text-sparkles`
+	static public let file_text_sparkles = LucideIcon(identifier: "file-text-sparkles")
+
 	/// `file-type`
 	static public let file_type = LucideIcon(identifier: "file-type")
 
@@ -2543,6 +2597,12 @@ extension LucideIcon {
 	/// `folders`
 	static public let folders = LucideIcon(identifier: "folders")
 
+	/// `football`
+	static public let football = LucideIcon(identifier: "football")
+
+	/// `football-helmet`
+	static public let football_helmet = LucideIcon(identifier: "football-helmet")
+
 	/// `footprints`
 	static public let footprints = LucideIcon(identifier: "footprints")
 
@@ -2696,6 +2756,9 @@ extension LucideIcon {
 	/// `globe-check`
 	static public let globe_check = LucideIcon(identifier: "globe-check")
 
+	/// `globe-clock`
+	static public let globe_clock = LucideIcon(identifier: "globe-clock")
+
 	/// `globe-code`
 	static public let globe_code = LucideIcon(identifier: "globe-code")
 
@@ -2713,6 +2776,9 @@ extension LucideIcon {
 
 	/// `goal`
 	static public let goal = LucideIcon(identifier: "goal")
+
+	/// `golf-ball`
+	static public let golf_ball = LucideIcon(identifier: "golf-ball")
 
 	/// `gpu`
 	static public let gpu = LucideIcon(identifier: "gpu")
@@ -2978,6 +3044,9 @@ extension LucideIcon {
 	/// `ice-cream-cone`
 	static public let ice_cream_cone = LucideIcon(identifier: "ice-cream-cone")
 
+	/// `ice-skate`
+	static public let ice_skate = LucideIcon(identifier: "ice-skate")
+
 	/// `id-card`
 	static public let id_card = LucideIcon(identifier: "id-card")
 
@@ -3001,6 +3070,9 @@ extension LucideIcon {
 
 	/// `image-plus`
 	static public let image_plus = LucideIcon(identifier: "image-plus")
+
+	/// `image-sparkles`
+	static public let image_sparkles = LucideIcon(identifier: "image-sparkles")
 
 	/// `image-up`
 	static public let image_up = LucideIcon(identifier: "image-up")
@@ -3407,6 +3479,9 @@ extension LucideIcon {
 	/// `list-x`
 	static public let list_x = LucideIcon(identifier: "list-x")
 
+	/// `list-x-corner`
+	static public let list_x_corner = LucideIcon(identifier: "list-x-corner")
+
 	/// `loader`
 	static public let loader = LucideIcon(identifier: "loader")
 
@@ -3490,6 +3565,9 @@ extension LucideIcon {
 
 	/// `mail-search`
 	static public let mail_search = LucideIcon(identifier: "mail-search")
+
+	/// `mail-send`
+	static public let mail_send = LucideIcon(identifier: "mail-send")
 
 	/// `mail-x`
 	static public let mail_x = LucideIcon(identifier: "mail-x")
@@ -4271,6 +4349,9 @@ extension LucideIcon {
 	/// `plane-landing`
 	static public let plane_landing = LucideIcon(identifier: "plane-landing")
 
+	/// `plane-off`
+	static public let plane_off = LucideIcon(identifier: "plane-off")
+
 	/// `plane-takeoff`
 	static public let plane_takeoff = LucideIcon(identifier: "plane-takeoff")
 
@@ -4445,8 +4526,11 @@ extension LucideIcon {
 	/// `rectangle-horizontal`
 	static public let rectangle_horizontal = LucideIcon(identifier: "rectangle-horizontal")
 
-	/// `rectangle-landscape-play`
-	static public let rectangle_landscape_play = LucideIcon(identifier: "rectangle-landscape-play")
+	/// `rectangle-horizontal-play`
+	static public let rectangle_horizontal_play = LucideIcon(identifier: "rectangle-horizontal-play")
+
+	/// `rectangle-horizontal-plus`
+	static public let rectangle_horizontal_plus = LucideIcon(identifier: "rectangle-horizontal-plus")
 
 	/// `rectangle-vertical`
 	static public let rectangle_vertical = LucideIcon(identifier: "rectangle-vertical")
@@ -4577,6 +4661,12 @@ extension LucideIcon {
 	/// `rows-2`
 	static public let rows_2 = LucideIcon(identifier: "rows-2")
 
+	/// `rows-2-plus-bottom`
+	static public let rows_2_plus_bottom = LucideIcon(identifier: "rows-2-plus-bottom")
+
+	/// `rows-2-plus-top`
+	static public let rows_2_plus_top = LucideIcon(identifier: "rows-2-plus-top")
+
 	/// `rows-3`
 	static public let rows_3 = LucideIcon(identifier: "rows-3")
 
@@ -4699,6 +4789,9 @@ extension LucideIcon {
 
 	/// `screw`
 	static public let screw = LucideIcon(identifier: "screw")
+
+	/// `screwdriver`
+	static public let screwdriver = LucideIcon(identifier: "screwdriver")
 
 	/// `scroll`
 	static public let scroll = LucideIcon(identifier: "scroll")
@@ -4885,6 +4978,9 @@ extension LucideIcon {
 
 	/// `shuffle`
 	static public let shuffle = LucideIcon(identifier: "shuffle")
+
+	/// `shuttlecock`
+	static public let shuttlecock = LucideIcon(identifier: "shuttlecock")
 
 	/// `sigma`
 	static public let sigma = LucideIcon(identifier: "sigma")
@@ -5351,6 +5447,9 @@ extension LucideIcon {
 	/// `square-plus`
 	static public let square_plus = LucideIcon(identifier: "square-plus")
 
+	/// `square-plus-corner`
+	static public let square_plus_corner = LucideIcon(identifier: "square-plus-corner")
+
 	/// `square-power`
 	static public let square_power = LucideIcon(identifier: "square-power")
 
@@ -5396,6 +5495,33 @@ extension LucideIcon {
 	/// `square-text`
 	static public let square_text = LucideIcon(identifier: "square-text")
 
+	/// `square-text-align-bottom-center`
+	static public let square_text_align_bottom_center = LucideIcon(identifier: "square-text-align-bottom-center")
+
+	/// `square-text-align-bottom-left`
+	static public let square_text_align_bottom_left = LucideIcon(identifier: "square-text-align-bottom-left")
+
+	/// `square-text-align-bottom-right`
+	static public let square_text_align_bottom_right = LucideIcon(identifier: "square-text-align-bottom-right")
+
+	/// `square-text-align-middle-center`
+	static public let square_text_align_middle_center = LucideIcon(identifier: "square-text-align-middle-center")
+
+	/// `square-text-align-middle-left`
+	static public let square_text_align_middle_left = LucideIcon(identifier: "square-text-align-middle-left")
+
+	/// `square-text-align-middle-right`
+	static public let square_text_align_middle_right = LucideIcon(identifier: "square-text-align-middle-right")
+
+	/// `square-text-align-top-center`
+	static public let square_text_align_top_center = LucideIcon(identifier: "square-text-align-top-center")
+
+	/// `square-text-align-top-left`
+	static public let square_text_align_top_left = LucideIcon(identifier: "square-text-align-top-left")
+
+	/// `square-text-align-top-right`
+	static public let square_text_align_top_right = LucideIcon(identifier: "square-text-align-top-right")
+
 	/// `square-user`
 	static public let square_user = LucideIcon(identifier: "square-user")
 
@@ -5426,6 +5552,12 @@ extension LucideIcon {
 	/// `squirrel`
 	static public let squirrel = LucideIcon(identifier: "squirrel")
 
+	/// `stairs-arrow-down-left`
+	static public let stairs_arrow_down_left = LucideIcon(identifier: "stairs-arrow-down-left")
+
+	/// `stairs-arrow-up-right`
+	static public let stairs_arrow_up_right = LucideIcon(identifier: "stairs-arrow-up-right")
+
 	/// `stamp`
 	static public let stamp = LucideIcon(identifier: "stamp")
 
@@ -5449,6 +5581,9 @@ extension LucideIcon {
 
 	/// `star-x`
 	static public let star_x = LucideIcon(identifier: "star-x")
+
+	/// `steering-wheel`
+	static public let steering_wheel = LucideIcon(identifier: "steering-wheel")
 
 	/// `step-back`
 	static public let step_back = LucideIcon(identifier: "step-back")
@@ -5591,6 +5726,9 @@ extension LucideIcon {
 	/// `table-rows-split`
 	static public let table_rows_split = LucideIcon(identifier: "table-rows-split")
 
+	/// `table-tennis`
+	static public let table_tennis = LucideIcon(identifier: "table-tennis")
+
 	/// `tablet`
 	static public let tablet = LucideIcon(identifier: "tablet")
 
@@ -5635,6 +5773,9 @@ extension LucideIcon {
 
 	/// `telescope`
 	static public let telescope = LucideIcon(identifier: "telescope")
+
+	/// `tennis-ball`
+	static public let tennis_ball = LucideIcon(identifier: "tennis-ball")
 
 	/// `tent`
 	static public let tent = LucideIcon(identifier: "tent")
@@ -5816,6 +5957,9 @@ extension LucideIcon {
 	/// `train-front-tunnel`
 	static public let train_front_tunnel = LucideIcon(identifier: "train-front-tunnel")
 
+	/// `train-high-speed`
+	static public let train_high_speed = LucideIcon(identifier: "train-high-speed")
+
 	/// `train-track`
 	static public let train_track = LucideIcon(identifier: "train-track")
 
@@ -5827,6 +5971,9 @@ extension LucideIcon {
 
 	/// `trash`
 	static public let trash = LucideIcon(identifier: "trash")
+
+	/// `trash-leaf`
+	static public let trash_leaf = LucideIcon(identifier: "trash-leaf")
 
 	/// `trash-off`
 	static public let trash_off = LucideIcon(identifier: "trash-off")

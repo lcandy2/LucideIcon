@@ -17,9 +17,6 @@ extension LucideIcon {
 	/// `a-large-small`
 	static public let a_large_small = LucideIcon(identifier: "a-large-small")
 
-	/// `accessibility`
-	static public let accessibility = LucideIcon(identifier: "accessibility")
-
 	/// `activity`
 	static public let activity = LucideIcon(identifier: "activity")
 
@@ -155,11 +152,17 @@ extension LucideIcon {
 	/// `app-window-mac-plus`
 	static public let app_window_mac_plus = LucideIcon(identifier: "app-window-mac-plus")
 
+	/// `app-window-mac-x`
+	static public let app_window_mac_x = LucideIcon(identifier: "app-window-mac-x")
+
 	/// `app-window-minus`
 	static public let app_window_minus = LucideIcon(identifier: "app-window-minus")
 
 	/// `app-window-plus`
 	static public let app_window_plus = LucideIcon(identifier: "app-window-plus")
+
+	/// `app-window-x`
+	static public let app_window_x = LucideIcon(identifier: "app-window-x")
 
 	/// `apple`
 	static public let apple = LucideIcon(identifier: "apple")
@@ -593,9 +596,6 @@ extension LucideIcon {
 	/// `biceps-flexed`
 	static public let biceps_flexed = LucideIcon(identifier: "biceps-flexed")
 
-	/// `bike`
-	static public let bike = LucideIcon(identifier: "bike")
-
 	/// `binary`
 	static public let binary = LucideIcon(identifier: "binary")
 
@@ -875,6 +875,12 @@ extension LucideIcon {
 	/// `bug-play`
 	static public let bug_play = LucideIcon(identifier: "bug-play")
 
+	/// `bug-stop`
+	static public let bug_stop = LucideIcon(identifier: "bug-stop")
+
+	/// `bug-x`
+	static public let bug_x = LucideIcon(identifier: "bug-x")
+
 	/// `building`
 	static public let building = LucideIcon(identifier: "building")
 
@@ -968,6 +974,9 @@ extension LucideIcon {
 	/// `calendar-range`
 	static public let calendar_range = LucideIcon(identifier: "calendar-range")
 
+	/// `calendar-rss`
+	static public let calendar_rss = LucideIcon(identifier: "calendar-rss")
+
 	/// `calendar-search`
 	static public let calendar_search = LucideIcon(identifier: "calendar-search")
 
@@ -982,6 +991,12 @@ extension LucideIcon {
 
 	/// `calendars`
 	static public let calendars = LucideIcon(identifier: "calendars")
+
+	/// `camcorder`
+	static public let camcorder = LucideIcon(identifier: "camcorder")
+
+	/// `camcorder-off`
+	static public let camcorder_off = LucideIcon(identifier: "camcorder-off")
 
 	/// `camera`
 	static public let camera = LucideIcon(identifier: "camera")
@@ -1489,6 +1504,9 @@ extension LucideIcon {
 
 	/// `circle-letter-z`
 	static public let circle_letter_z = LucideIcon(identifier: "circle-letter-z")
+
+	/// `circle-list`
+	static public let circle_list = LucideIcon(identifier: "circle-list")
 
 	/// `circle-minus`
 	static public let circle_minus = LucideIcon(identifier: "circle-minus")
@@ -2023,6 +2041,9 @@ extension LucideIcon {
 
 	/// `disc-album`
 	static public let disc_album = LucideIcon(identifier: "disc-album")
+
+	/// `display-port`
+	static public let display_port = LucideIcon(identifier: "display-port")
 
 	/// `divide`
 	static public let divide = LucideIcon(identifier: "divide")
@@ -2822,6 +2843,15 @@ extension LucideIcon {
 	/// `grid-3x3-off`
 	static public let grid_3x3_off = LucideIcon(identifier: "grid-3x3-off")
 
+	/// `grid-lines`
+	static public let grid_lines = LucideIcon(identifier: "grid-lines")
+
+	/// `grid-lines-horizontal`
+	static public let grid_lines_horizontal = LucideIcon(identifier: "grid-lines-horizontal")
+
+	/// `grid-lines-vertical`
+	static public let grid_lines_vertical = LucideIcon(identifier: "grid-lines-vertical")
+
 	/// `grip`
 	static public let grip = LucideIcon(identifier: "grip")
 
@@ -2887,6 +2917,9 @@ extension LucideIcon {
 
 	/// `handle-bottom-right`
 	static public let handle_bottom_right = LucideIcon(identifier: "handle-bottom-right")
+
+	/// `hands-folded`
+	static public let hands_folded = LucideIcon(identifier: "hands-folded")
 
 	/// `handshake`
 	static public let handshake = LucideIcon(identifier: "handshake")
@@ -3032,6 +3065,9 @@ extension LucideIcon {
 	/// `house-plus`
 	static public let house_plus = LucideIcon(identifier: "house-plus")
 
+	/// `house-plus-center`
+	static public let house_plus_center = LucideIcon(identifier: "house-plus-center")
+
 	/// `house-wifi`
 	static public let house_wifi = LucideIcon(identifier: "house-wifi")
 
@@ -3058,6 +3094,9 @@ extension LucideIcon {
 
 	/// `image-down`
 	static public let image_down = LucideIcon(identifier: "image-down")
+
+	/// `image-exclamation-point`
+	static public let image_exclamation_point = LucideIcon(identifier: "image-exclamation-point")
 
 	/// `image-minus`
 	static public let image_minus = LucideIcon(identifier: "image-minus")
@@ -3401,11 +3440,23 @@ extension LucideIcon {
 	/// `link`
 	static public let link = LucideIcon(identifier: "link")
 
-	/// `link-2`
-	static public let link_2 = LucideIcon(identifier: "link-2")
+	/// `link-broken`
+	static public let link_broken = LucideIcon(identifier: "link-broken")
 
-	/// `link-2-off`
-	static public let link_2_off = LucideIcon(identifier: "link-2-off")
+	/// `link-horizontal`
+	static public let link_horizontal = LucideIcon(identifier: "link-horizontal")
+
+	/// `link-horizontal-broken`
+	static public let link_horizontal_broken = LucideIcon(identifier: "link-horizontal-broken")
+
+	/// `link-horizontal-off`
+	static public let link_horizontal_off = LucideIcon(identifier: "link-horizontal-off")
+
+	/// `link-interlocked`
+	static public let link_interlocked = LucideIcon(identifier: "link-interlocked")
+
+	/// `link-off`
+	static public let link_off = LucideIcon(identifier: "link-off")
 
 	/// `list`
 	static public let list = LucideIcon(identifier: "list")
@@ -3995,14 +4046,14 @@ extension LucideIcon {
 	/// `navigation`
 	static public let navigation = LucideIcon(identifier: "navigation")
 
-	/// `navigation-2`
-	static public let navigation_2 = LucideIcon(identifier: "navigation-2")
-
-	/// `navigation-2-off`
-	static public let navigation_2_off = LucideIcon(identifier: "navigation-2-off")
-
 	/// `navigation-off`
 	static public let navigation_off = LucideIcon(identifier: "navigation-off")
+
+	/// `navigation-vertical`
+	static public let navigation_vertical = LucideIcon(identifier: "navigation-vertical")
+
+	/// `navigation-vertical-off`
+	static public let navigation_vertical_off = LucideIcon(identifier: "navigation-vertical-off")
 
 	/// `nepali-rupee`
 	static public let nepali_rupee = LucideIcon(identifier: "nepali-rupee")
@@ -4265,8 +4316,47 @@ extension LucideIcon {
 	/// `perfume-bottle`
 	static public let perfume_bottle = LucideIcon(identifier: "perfume-bottle")
 
-	/// `person-standing`
-	static public let person_standing = LucideIcon(identifier: "person-standing")
+	/// `person`
+	static public let person = LucideIcon(identifier: "person")
+
+	/// `person-arms-spread`
+	static public let person_arms_spread = LucideIcon(identifier: "person-arms-spread")
+
+	/// `person-cycling`
+	static public let person_cycling = LucideIcon(identifier: "person-cycling")
+
+	/// `person-ellipse`
+	static public let person_ellipse = LucideIcon(identifier: "person-ellipse")
+
+	/// `person-height`
+	static public let person_height = LucideIcon(identifier: "person-height")
+
+	/// `person-running`
+	static public let person_running = LucideIcon(identifier: "person-running")
+
+	/// `person-sitting`
+	static public let person_sitting = LucideIcon(identifier: "person-sitting")
+
+	/// `person-swimming`
+	static public let person_swimming = LucideIcon(identifier: "person-swimming")
+
+	/// `person-walking`
+	static public let person_walking = LucideIcon(identifier: "person-walking")
+
+	/// `person-walking-cane`
+	static public let person_walking_cane = LucideIcon(identifier: "person-walking-cane")
+
+	/// `person-walking-stick`
+	static public let person_walking_stick = LucideIcon(identifier: "person-walking-stick")
+
+	/// `person-wheelchair`
+	static public let person_wheelchair = LucideIcon(identifier: "person-wheelchair")
+
+	/// `person-wheelchair-mobility`
+	static public let person_wheelchair_mobility = LucideIcon(identifier: "person-wheelchair-mobility")
+
+	/// `persons-holding-hands`
+	static public let persons_holding_hands = LucideIcon(identifier: "persons-holding-hands")
 
 	/// `phi`
 	static public let phi = LucideIcon(identifier: "phi")
@@ -4534,6 +4624,9 @@ extension LucideIcon {
 
 	/// `rectangle-vertical`
 	static public let rectangle_vertical = LucideIcon(identifier: "rectangle-vertical")
+
+	/// `rectangle-vertical-arrow-down`
+	static public let rectangle_vertical_arrow_down = LucideIcon(identifier: "rectangle-vertical-arrow-down")
 
 	/// `recycle`
 	static public let recycle = LucideIcon(identifier: "recycle")
@@ -4813,6 +4906,9 @@ extension LucideIcon {
 
 	/// `search-slash`
 	static public let search_slash = LucideIcon(identifier: "search-slash")
+
+	/// `search-sparkles`
+	static public let search_sparkles = LucideIcon(identifier: "search-sparkles")
 
 	/// `search-x`
 	static public let search_x = LucideIcon(identifier: "search-x")
@@ -5393,6 +5489,9 @@ extension LucideIcon {
 	/// `square-library`
 	static public let square_library = LucideIcon(identifier: "square-library")
 
+	/// `square-list`
+	static public let square_list = LucideIcon(identifier: "square-list")
+
 	/// `square-menu`
 	static public let square_menu = LucideIcon(identifier: "square-menu")
 
@@ -5470,12 +5569,6 @@ extension LucideIcon {
 
 	/// `square-sparkles`
 	static public let square_sparkles = LucideIcon(identifier: "square-sparkles")
-
-	/// `square-split-horizontal`
-	static public let square_split_horizontal = LucideIcon(identifier: "square-split-horizontal")
-
-	/// `square-split-vertical`
-	static public let square_split_vertical = LucideIcon(identifier: "square-split-vertical")
 
 	/// `square-square`
 	static public let square_square = LucideIcon(identifier: "square-square")
@@ -6071,12 +6164,6 @@ extension LucideIcon {
 	/// `university`
 	static public let university = LucideIcon(identifier: "university")
 
-	/// `unlink`
-	static public let unlink = LucideIcon(identifier: "unlink")
-
-	/// `unlink-2`
-	static public let unlink_2 = LucideIcon(identifier: "unlink-2")
-
 	/// `unplug`
 	static public let unplug = LucideIcon(identifier: "unplug")
 
@@ -6160,6 +6247,9 @@ extension LucideIcon {
 
 	/// `user-round-star`
 	static public let user_round_star = LucideIcon(identifier: "user-round-star")
+
+	/// `user-round-stethoscope`
+	static public let user_round_stethoscope = LucideIcon(identifier: "user-round-stethoscope")
 
 	/// `user-round-x`
 	static public let user_round_x = LucideIcon(identifier: "user-round-x")
